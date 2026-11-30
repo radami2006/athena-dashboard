@@ -1,0 +1,209 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/* ------------------------------------------------------------------ tokens */
+:root {
+  --page: #f7f4ee;
+  --card: #fdfbf7;
+  --sunken: #f1ece1;
+  --raised: #ffffff;
+  --ink: 30 42 50; /* Deep Ink as rgb channels, for hairlines */
+  --text: #1e2a32;
+  --text-muted: #5e666b;
+  --text-faint: #7c8387;
+  --border: rgb(var(--ink) / 0.08);
+  --border-strong: rgb(var(--ink) / 0.16);
+  --accent: #17877a;
+  --accent-text: #0f6e63;
+  --accent-fill: #11776b;
+  --accent-fill-hover: #0d675d;
+  --on-accent: #ffffff;
+  --accent-wash: #e3efeb;
+  --olive: #7d8f3a;
+  --bar: #c9c3b6;
+  --bar-strong: #9c968a;
+  --grid: rgb(var(--ink) / 0.07);
+  --scrim: rgb(30 42 50 / 0.32);
+  --shadow-float: 0 1px 2px rgb(30 42 50 / 0.06), 0 8px 24px rgb(30 42 50 / 0.1);
+  --map-1: #e6f0ed;
+  --map-2: #c4dfd9;
+  --map-3: #94c6bc;
+  --map-4: #55a99b;
+  --map-5: #0e6258;
+  --map-line: #fdfbf7;
+  --sidebar: #f1ece1;
+  --map-ink-1: #1e2a32;
+  --map-ink-2: #1e2a32;
+  --map-ink-3: #1e2a32;
+  --map-ink-4: #1e2a32;
+  --map-ink-5: #fdfbf7;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --page: #1e2a32;
+  --card: #24323b;
+  --sunken: #2a3841;
+  --raised: #2a3943;
+  --ink: 239 235 226;
+  --text: #efebe2;
+  --text-muted: #a5adaf;
+  --text-faint: #7f898d;
+  --accent: #2fa394;
+  --accent-text: #5cc4b5;
+  --accent-fill: #4db8a9;
+  --accent-fill-hover: #62c4b6;
+  --on-accent: #1e2a32;
+  --accent-wash: #22403f;
+  --olive: #a4b65c;
+  --bar: #4a5960;
+  --bar-strong: #6c7a80;
+  --scrim: rgb(10 16 20 / 0.55);
+  --shadow-float: 0 1px 2px rgb(0 0 0 / 0.2), 0 12px 32px rgb(0 0 0 / 0.28);
+  --map-1: #2b3d45;
+  --map-2: #2c5552;
+  --map-3: #2f6f69;
+  --map-4: #47a293;
+  --map-5: #7fd0c1;
+  --map-line: #24323b;
+  --sidebar: #1e2a32; /* equals the reverse logo's own background */
+  --page: #1b262d;
+  --map-ink-1: #efebe2;
+  --map-ink-2: #efebe2;
+  --map-ink-3: #efebe2;
+  --map-ink-4: #1e2a32;
+  --map-ink-5: #1e2a32;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Crimson Text', Georgia, serif;
+
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-sunken: var(--sunken);
+  --color-sidebar: var(--sidebar);
+  --color-raised: var(--raised);
+  --color-text: var(--text);
+  --color-muted: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-accent-fill: var(--accent-fill);
+  --color-accent-fill-hover: var(--accent-fill-hover);
+  --color-on-accent: var(--on-accent);
+  --color-accent-wash: var(--accent-wash);
+  --color-olive: var(--olive);
+
+  --text-label: 12px;
+  --text-label--line-height: 16px;
+  --text-table: 13px;
+  --text-table--line-height: 20px;
+  --text-body: 14px;
+  --text-body--line-height: 20px;
+  --text-section: 16px;
+  --text-section--line-height: 24px;
+  --text-drawer: 20px;
+  --text-drawer--line-height: 28px;
+  --text-figure: 28px;
+  --text-figure--line-height: 32px;
+  --text-title: 32px;
+  --text-title--line-height: 36px;
+  --text-hero: 44px;
+  --text-hero--line-height: 48px;
+
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+
+  --shadow-float: var(--shadow-float);
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+/* ------------------------------------------------------------------ base */
+html,
+body {
+  background: var(--page);
+  color: var(--text);
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+/* Visible focus everywhere, never on mouse click */
+:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.focus-inset:focus-visible {
+  outline-offset: -2px;
+}
+
+/* the logo dot: status and selection marker, nothing else */
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex: none;
+}
+
+.t-calm {
+  transition-timing-function: var(--ease-calm);
+  transition-duration: 160ms;
+}
+
+dialog::backdrop {
+  background: var(--scrim);
+}
+dialog[open] {
+  animation: dialog-in 180ms var(--ease-calm);
+}
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+select {
+  appearance: none;
+  background-image: none;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}

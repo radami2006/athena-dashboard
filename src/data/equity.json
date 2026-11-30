@@ -1,0 +1,701 @@
+{
+ "region": "Norvane Region",
+ "period": "Q3 2026",
+ "previous": "Q2 2026",
+ "asOf": "2026-11-27T22:00:00",
+ "standardDays": 60,
+ "specialties": [
+  "Cardiology",
+  "Orthopaedics",
+  "Oncology",
+  "Ophthalmology",
+  "Neurology",
+  "General surgery"
+ ],
+ "areas": [
+  {
+   "id": "hollin",
+   "name": "Hollin Coast",
+   "hospital": "Hollin General Hospital",
+   "population": 184200
+  },
+  {
+   "id": "saltwick",
+   "name": "Saltwick",
+   "hospital": "Saltwick Community Hospital",
+   "population": 96400
+  },
+  {
+   "id": "pellam",
+   "name": "Pellam",
+   "hospital": "Pellam District Hospital",
+   "population": 142800
+  },
+  {
+   "id": "oakrey",
+   "name": "Oakrey",
+   "hospital": "Oakrey Health Centre",
+   "population": 78900
+  },
+  {
+   "id": "lindgate",
+   "name": "Lindgate",
+   "hospital": "Lindgate University Hospital",
+   "population": 412600
+  },
+  {
+   "id": "brannoch",
+   "name": "Brannoch",
+   "hospital": "Brannoch Valley Hospital",
+   "population": 88300
+  },
+  {
+   "id": "ferrowdale",
+   "name": "Ferrowdale",
+   "hospital": "Ferrowdale Hospital",
+   "population": 121500
+  },
+  {
+   "id": "wexholm",
+   "name": "Wexholm",
+   "hospital": "Wexholm Hospital",
+   "population": 156700
+  },
+  {
+   "id": "tarnmoor",
+   "name": "Tarnmoor",
+   "hospital": "Tarnmoor Cottage Hospital",
+   "population": 52100
+  },
+  {
+   "id": "eastmere",
+   "name": "Eastmere",
+   "hospital": "Eastmere District Hospital",
+   "population": 109800
+  },
+  {
+   "id": "dunmarrow",
+   "name": "Dunmarrow",
+   "hospital": "Dunmarrow Hospital",
+   "population": 93600
+  }
+ ],
+ "measures": {
+  "hollin": {
+   "Cardiology": {
+    "medianWait": 35,
+    "prevMedianWait": 35,
+    "waiting": 669,
+    "within60": 0.821,
+    "prevWithin60": 0.807,
+    "over90": 26,
+    "prevOver90": 25
+   },
+   "Orthopaedics": {
+    "medianWait": 53,
+    "prevMedianWait": 51,
+    "waiting": 1020,
+    "within60": 0.706,
+    "prevWithin60": 0.71,
+    "over90": 84,
+    "prevOver90": 75
+   },
+   "Oncology": {
+    "medianWait": 18,
+    "prevMedianWait": 17,
+    "waiting": 364,
+    "within60": 0.904,
+    "prevWithin60": 0.912,
+    "over90": 7,
+    "prevOver90": 6
+   },
+   "Ophthalmology": {
+    "medianWait": 42,
+    "prevMedianWait": 42,
+    "waiting": 861,
+    "within60": 0.778,
+    "prevWithin60": 0.761,
+    "over90": 45,
+    "prevOver90": 43
+   },
+   "Neurology": {
+    "medianWait": 47,
+    "prevMedianWait": 47,
+    "waiting": 508,
+    "within60": 0.761,
+    "prevWithin60": 0.761,
+    "over90": 32,
+    "prevOver90": 31
+   },
+   "General surgery": {
+    "medianWait": 40,
+    "prevMedianWait": 40,
+    "waiting": 758,
+    "within60": 0.785,
+    "prevWithin60": 0.782,
+    "over90": 36,
+    "prevOver90": 35
+   }
+  },
+  "saltwick": {
+   "Cardiology": {
+    "medianWait": 40,
+    "prevMedianWait": 36,
+    "waiting": 356,
+    "within60": 0.801,
+    "prevWithin60": 0.799,
+    "over90": 17,
+    "prevOver90": 14
+   },
+   "Orthopaedics": {
+    "medianWait": 57,
+    "prevMedianWait": 56,
+    "waiting": 565,
+    "within60": 0.697,
+    "prevWithin60": 0.692,
+    "over90": 55,
+    "prevOver90": 51
+   },
+   "Oncology": {
+    "medianWait": 22,
+    "prevMedianWait": 19,
+    "waiting": 208,
+    "within60": 0.888,
+    "prevWithin60": 0.896,
+    "over90": 5,
+    "prevOver90": 4
+   },
+   "Ophthalmology": {
+    "medianWait": 51,
+    "prevMedianWait": 51,
+    "waiting": 481,
+    "within60": 0.734,
+    "prevWithin60": 0.717,
+    "over90": 36,
+    "prevOver90": 35
+   },
+   "Neurology": {
+    "medianWait": 54,
+    "prevMedianWait": 54,
+    "waiting": 289,
+    "within60": 0.71,
+    "prevWithin60": 0.718,
+    "over90": 25,
+    "prevOver90": 24
+   },
+   "General surgery": {
+    "medianWait": 44,
+    "prevMedianWait": 42,
+    "waiting": 431,
+    "within60": 0.765,
+    "prevWithin60": 0.785,
+    "over90": 24,
+    "prevOver90": 22
+   }
+  },
+  "pellam": {
+   "Cardiology": {
+    "medianWait": 32,
+    "prevMedianWait": 32,
+    "waiting": 480,
+    "within60": 0.848,
+    "prevWithin60": 0.831,
+    "over90": 16,
+    "prevOver90": 16
+   },
+   "Orthopaedics": {
+    "medianWait": 45,
+    "prevMedianWait": 47,
+    "waiting": 670,
+    "within60": 0.773,
+    "prevWithin60": 0.76,
+    "over90": 39,
+    "prevOver90": 41
+   },
+   "Oncology": {
+    "medianWait": 16,
+    "prevMedianWait": 18,
+    "waiting": 264,
+    "within60": 0.93,
+    "prevWithin60": 0.909,
+    "over90": 5,
+    "prevOver90": 5
+   },
+   "Ophthalmology": {
+    "medianWait": 40,
+    "prevMedianWait": 39,
+    "waiting": 554,
+    "within60": 0.802,
+    "prevWithin60": 0.797,
+    "over90": 26,
+    "prevOver90": 25
+   },
+   "Neurology": {
+    "medianWait": 45,
+    "prevMedianWait": 47,
+    "waiting": 357,
+    "within60": 0.761,
+    "prevWithin60": 0.733,
+    "over90": 21,
+    "prevOver90": 22
+   },
+   "General surgery": {
+    "medianWait": 36,
+    "prevMedianWait": 35,
+    "waiting": 589,
+    "within60": 0.82,
+    "prevWithin60": 0.803,
+    "over90": 24,
+    "prevOver90": 22
+   }
+  },
+  "oakrey": {
+   "Cardiology": {
+    "medianWait": 35,
+    "prevMedianWait": 33,
+    "waiting": 268,
+    "within60": 0.816,
+    "prevWithin60": 0.814,
+    "over90": 10,
+    "prevOver90": 9
+   },
+   "Orthopaedics": {
+    "medianWait": 50,
+    "prevMedianWait": 49,
+    "waiting": 424,
+    "within60": 0.732,
+    "prevWithin60": 0.727,
+    "over90": 31,
+    "prevOver90": 29
+   },
+   "Oncology": {
+    "medianWait": 16,
+    "prevMedianWait": 16,
+    "waiting": 160,
+    "within60": 0.937,
+    "prevWithin60": 0.919,
+    "over90": 3,
+    "prevOver90": 3
+   },
+   "Ophthalmology": {
+    "medianWait": 39,
+    "prevMedianWait": 38,
+    "waiting": 351,
+    "within60": 0.785,
+    "prevWithin60": 0.803,
+    "over90": 16,
+    "prevOver90": 15
+   },
+   "Neurology": {
+    "medianWait": 49,
+    "prevMedianWait": 51,
+    "waiting": 203,
+    "within60": 0.725,
+    "prevWithin60": 0.728,
+    "over90": 14,
+    "prevOver90": 15
+   },
+   "General surgery": {
+    "medianWait": 36,
+    "prevMedianWait": 38,
+    "waiting": 309,
+    "within60": 0.806,
+    "prevWithin60": 0.789,
+    "over90": 12,
+    "prevOver90": 13
+   }
+  },
+  "lindgate": {
+   "Cardiology": {
+    "medianWait": 27,
+    "prevMedianWait": 30,
+    "waiting": 1168,
+    "within60": 0.86,
+    "prevWithin60": 0.842,
+    "over90": 32,
+    "prevOver90": 36
+   },
+   "Orthopaedics": {
+    "medianWait": 43,
+    "prevMedianWait": 44,
+    "waiting": 1882,
+    "within60": 0.778,
+    "prevWithin60": 0.761,
+    "over90": 102,
+    "prevOver90": 103
+   },
+   "Oncology": {
+    "medianWait": 13,
+    "prevMedianWait": 16,
+    "waiting": 671,
+    "within60": 0.931,
+    "prevWithin60": 0.915,
+    "over90": 10,
+    "prevOver90": 11
+   },
+   "Ophthalmology": {
+    "medianWait": 34,
+    "prevMedianWait": 38,
+    "waiting": 1601,
+    "within60": 0.837,
+    "prevWithin60": 0.788,
+    "over90": 59,
+    "prevOver90": 68
+   },
+   "Neurology": {
+    "medianWait": 34,
+    "prevMedianWait": 38,
+    "waiting": 905,
+    "within60": 0.835,
+    "prevWithin60": 0.787,
+    "over90": 34,
+    "prevOver90": 38
+   },
+   "General surgery": {
+    "medianWait": 27,
+    "prevMedianWait": 32,
+    "waiting": 1481,
+    "within60": 0.866,
+    "prevWithin60": 0.849,
+    "over90": 41,
+    "prevOver90": 49
+   }
+  },
+  "brannoch": {
+   "Cardiology": {
+    "medianWait": 40,
+    "prevMedianWait": 38,
+    "waiting": 347,
+    "within60": 0.793,
+    "prevWithin60": 0.811,
+    "over90": 17,
+    "prevOver90": 15
+   },
+   "Orthopaedics": {
+    "medianWait": 64,
+    "prevMedianWait": 62,
+    "waiting": 526,
+    "within60": 0.656,
+    "prevWithin60": 0.649,
+    "over90": 68,
+    "prevOver90": 61
+   },
+   "Oncology": {
+    "medianWait": 21,
+    "prevMedianWait": 19,
+    "waiting": 192,
+    "within60": 0.887,
+    "prevWithin60": 0.9,
+    "over90": 4,
+    "prevOver90": 4
+   },
+   "Ophthalmology": {
+    "medianWait": 49,
+    "prevMedianWait": 49,
+    "waiting": 428,
+    "within60": 0.735,
+    "prevWithin60": 0.726,
+    "over90": 30,
+    "prevOver90": 29
+   },
+   "Neurology": {
+    "medianWait": 55,
+    "prevMedianWait": 54,
+    "waiting": 264,
+    "within60": 0.707,
+    "prevWithin60": 0.701,
+    "over90": 24,
+    "prevOver90": 22
+   },
+   "General surgery": {
+    "medianWait": 42,
+    "prevMedianWait": 41,
+    "waiting": 427,
+    "within60": 0.789,
+    "prevWithin60": 0.794,
+    "over90": 22,
+    "prevOver90": 21
+   }
+  },
+  "ferrowdale": {
+   "Cardiology": {
+    "medianWait": 38,
+    "prevMedianWait": 38,
+    "waiting": 434,
+    "within60": 0.796,
+    "prevWithin60": 0.814,
+    "over90": 19,
+    "prevOver90": 18
+   },
+   "Orthopaedics": {
+    "medianWait": 58,
+    "prevMedianWait": 58,
+    "waiting": 704,
+    "within60": 0.683,
+    "prevWithin60": 0.682,
+    "over90": 71,
+    "prevOver90": 69
+   },
+   "Oncology": {
+    "medianWait": 20,
+    "prevMedianWait": 17,
+    "waiting": 258,
+    "within60": 0.895,
+    "prevWithin60": 0.936,
+    "over90": 5,
+    "prevOver90": 5
+   },
+   "Ophthalmology": {
+    "medianWait": 43,
+    "prevMedianWait": 44,
+    "waiting": 546,
+    "within60": 0.759,
+    "prevWithin60": 0.754,
+    "over90": 29,
+    "prevOver90": 30
+   },
+   "Neurology": {
+    "medianWait": 48,
+    "prevMedianWait": 48,
+    "waiting": 314,
+    "within60": 0.747,
+    "prevWithin60": 0.739,
+    "over90": 21,
+    "prevOver90": 20
+   },
+   "General surgery": {
+    "medianWait": 38,
+    "prevMedianWait": 36,
+    "waiting": 501,
+    "within60": 0.796,
+    "prevWithin60": 0.799,
+    "over90": 22,
+    "prevOver90": 20
+   }
+  },
+  "wexholm": {
+   "Cardiology": {
+    "medianWait": 32,
+    "prevMedianWait": 33,
+    "waiting": 526,
+    "within60": 0.836,
+    "prevWithin60": 0.83,
+    "over90": 18,
+    "prevOver90": 18
+   },
+   "Orthopaedics": {
+    "medianWait": 53,
+    "prevMedianWait": 54,
+    "waiting": 784,
+    "within60": 0.702,
+    "prevWithin60": 0.714,
+    "over90": 64,
+    "prevOver90": 65
+   },
+   "Oncology": {
+    "medianWait": 18,
+    "prevMedianWait": 17,
+    "waiting": 301,
+    "within60": 0.91,
+    "prevWithin60": 0.929,
+    "over90": 6,
+    "prevOver90": 5
+   },
+   "Ophthalmology": {
+    "medianWait": 41,
+    "prevMedianWait": 43,
+    "waiting": 675,
+    "within60": 0.788,
+    "prevWithin60": 0.771,
+    "over90": 34,
+    "prevOver90": 35
+   },
+   "Neurology": {
+    "medianWait": 42,
+    "prevMedianWait": 40,
+    "waiting": 395,
+    "within60": 0.777,
+    "prevWithin60": 0.789,
+    "over90": 20,
+    "prevOver90": 18
+   },
+   "General surgery": {
+    "medianWait": 35,
+    "prevMedianWait": 34,
+    "waiting": 659,
+    "within60": 0.814,
+    "prevWithin60": 0.819,
+    "over90": 25,
+    "prevOver90": 24
+   }
+  },
+  "tarnmoor": {
+   "Cardiology": {
+    "medianWait": 48,
+    "prevMedianWait": 42,
+    "waiting": 208,
+    "within60": 0.757,
+    "prevWithin60": 0.778,
+    "over90": 14,
+    "prevOver90": 10
+   },
+   "Orthopaedics": {
+    "medianWait": 69,
+    "prevMedianWait": 66,
+    "waiting": 348,
+    "within60": 0.622,
+    "prevWithin60": 0.647,
+    "over90": 56,
+    "prevOver90": 48
+   },
+   "Oncology": {
+    "medianWait": 26,
+    "prevMedianWait": 20,
+    "waiting": 130,
+    "within60": 0.862,
+    "prevWithin60": 0.9,
+    "over90": 3,
+    "prevOver90": 3
+   },
+   "Ophthalmology": {
+    "medianWait": 59,
+    "prevMedianWait": 57,
+    "waiting": 271,
+    "within60": 0.683,
+    "prevWithin60": 0.687,
+    "over90": 29,
+    "prevOver90": 25
+   },
+   "Neurology": {
+    "medianWait": 68,
+    "prevMedianWait": 65,
+    "waiting": 159,
+    "within60": 0.631,
+    "prevWithin60": 0.654,
+    "over90": 24,
+    "prevOver90": 21
+   },
+   "General surgery": {
+    "medianWait": 53,
+    "prevMedianWait": 50,
+    "waiting": 262,
+    "within60": 0.699,
+    "prevWithin60": 0.73,
+    "over90": 21,
+    "prevOver90": 18
+   }
+  },
+  "eastmere": {
+   "Cardiology": {
+    "medianWait": 47,
+    "prevMedianWait": 40,
+    "waiting": 487,
+    "within60": 0.751,
+    "prevWithin60": 0.788,
+    "over90": 31,
+    "prevOver90": 23
+   },
+   "Orthopaedics": {
+    "medianWait": 82,
+    "prevMedianWait": 78,
+    "waiting": 721,
+    "within60": 0.558,
+    "prevWithin60": 0.581,
+    "over90": 198,
+    "prevOver90": 162
+   },
+   "Oncology": {
+    "medianWait": 28,
+    "prevMedianWait": 23,
+    "waiting": 285,
+    "within60": 0.872,
+    "prevWithin60": 0.9,
+    "over90": 8,
+    "prevOver90": 6
+   },
+   "Ophthalmology": {
+    "medianWait": 57,
+    "prevMedianWait": 54,
+    "waiting": 611,
+    "within60": 0.681,
+    "prevWithin60": 0.695,
+    "over90": 59,
+    "prevOver90": 51
+   },
+   "Neurology": {
+    "medianWait": 69,
+    "prevMedianWait": 66,
+    "waiting": 366,
+    "within60": 0.608,
+    "prevWithin60": 0.647,
+    "over90": 58,
+    "prevOver90": 50
+   },
+   "General surgery": {
+    "medianWait": 55,
+    "prevMedianWait": 50,
+    "waiting": 582,
+    "within60": 0.691,
+    "prevWithin60": 0.72,
+    "over90": 52,
+    "prevOver90": 41
+   }
+  },
+  "dunmarrow": {
+   "Cardiology": {
+    "medianWait": 44,
+    "prevMedianWait": 41,
+    "waiting": 395,
+    "within60": 0.774,
+    "prevWithin60": 0.779,
+    "over90": 22,
+    "prevOver90": 19
+   },
+   "Orthopaedics": {
+    "medianWait": 67,
+    "prevMedianWait": 62,
+    "waiting": 551,
+    "within60": 0.628,
+    "prevWithin60": 0.657,
+    "over90": 81,
+    "prevOver90": 64
+   },
+   "Oncology": {
+    "medianWait": 23,
+    "prevMedianWait": 21,
+    "waiting": 215,
+    "within60": 0.882,
+    "prevWithin60": 0.885,
+    "over90": 5,
+    "prevOver90": 5
+   },
+   "Ophthalmology": {
+    "medianWait": 50,
+    "prevMedianWait": 47,
+    "waiting": 472,
+    "within60": 0.723,
+    "prevWithin60": 0.74,
+    "over90": 34,
+    "prevOver90": 29
+   },
+   "Neurology": {
+    "medianWait": 64,
+    "prevMedianWait": 60,
+    "waiting": 293,
+    "within60": 0.635,
+    "prevWithin60": 0.676,
+    "over90": 38,
+    "prevOver90": 31
+   },
+   "General surgery": {
+    "medianWait": 48,
+    "prevMedianWait": 46,
+    "waiting": 427,
+    "within60": 0.74,
+    "prevWithin60": 0.765,
+    "over90": 28,
+    "prevOver90": 25
+   }
+  }
+ }
+}

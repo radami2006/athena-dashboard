@@ -1,0 +1,2689 @@
+{
+ "hospital": "Hollin General Hospital",
+ "asOf": "2026-11-28T06:00:00",
+ "previousMonth": {
+  "open": 41,
+  "over14": 11,
+  "reviewedWeek": 9
+ },
+ "alerts": [
+  {
+   "id": "AL-20420",
+   "patientRef": "PX-57738",
+   "ageBand": "70–79",
+   "type": "missed_followup",
+   "detail": "Fracture clinic review",
+   "team": "Orthopaedics",
+   "dueDate": "2026-11-10",
+   "raisedAt": "2026-11-24",
+   "daysOverdue": 4,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-25",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-10",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-15",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 35
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-24T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20427",
+   "patientRef": "PX-95951",
+   "ageBand": "40–49",
+   "type": "missed_followup",
+   "detail": "Fracture clinic review",
+   "team": "Orthopaedics",
+   "dueDate": "2026-10-20",
+   "raisedAt": "2026-11-03",
+   "daysOverdue": 25,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-30",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-22",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 18
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-03T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20435",
+   "patientRef": "PX-98709",
+   "ageBand": "30–39",
+   "type": "missed_followup",
+   "detail": "Surveillance clinic, 3-month",
+   "team": "Oncology",
+   "dueDate": "2026-10-08",
+   "raisedAt": "2026-10-22",
+   "daysOverdue": 37,
+   "status": "assigned",
+   "assignedTeam": "Radiology",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-16",
+     "source": "Patient administration system",
+     "event": "Discharged from oncology ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-08",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-13",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-10-22",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 19
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-22T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "S. Ferreira",
+     "action": "Assigned to Radiology",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20441",
+   "patientRef": "PX-83364",
+   "ageBand": "60–69",
+   "type": "missed_followup",
+   "detail": "Post-treatment review",
+   "team": "Oncology",
+   "dueDate": "2026-11-06",
+   "raisedAt": "2026-11-20",
+   "daysOverdue": 8,
+   "status": "reviewed",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-05",
+     "source": "Patient administration system",
+     "event": "Discharged from oncology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-06",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-08",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-20",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 12
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-20T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "S. Ferreira",
+     "action": "Marked as reviewed",
+     "reason": "Already rebooked by clinic"
+    }
+   ]
+  },
+  {
+   "id": "AL-20451",
+   "patientRef": "PX-30004",
+   "ageBand": "50–59",
+   "type": "missed_followup",
+   "detail": "Anticoagulation clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-09",
+   "raisedAt": "2026-11-23",
+   "daysOverdue": 5,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-03",
+     "source": "Patient administration system",
+     "event": "Discharged from internal medicine ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-09",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-10",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 40
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-23T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20457",
+   "patientRef": "PX-93094",
+   "ageBand": "50–59",
+   "type": "missed_followup",
+   "detail": "Review after heart failure admission",
+   "team": "Cardiology",
+   "dueDate": "2026-11-05",
+   "raisedAt": "2026-11-19",
+   "daysOverdue": 9,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-16",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-05",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-19",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 33
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-19T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20464",
+   "patientRef": "PX-79078",
+   "ageBand": "30–39",
+   "type": "missed_followup",
+   "detail": "Fracture clinic review",
+   "team": "Orthopaedics",
+   "dueDate": "2026-10-31",
+   "raisedAt": "2026-11-14",
+   "daysOverdue": 14,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-29",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-31",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-01",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-14",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 28
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-14T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20472",
+   "patientRef": "PX-90485",
+   "ageBand": "30–39",
+   "type": "missed_followup",
+   "detail": "Review after pneumonia admission",
+   "team": "Internal medicine",
+   "dueDate": "2026-10-07",
+   "raisedAt": "2026-10-21",
+   "daysOverdue": 38,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-05",
+     "source": "Patient administration system",
+     "event": "Discharged from internal medicine ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-08",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-10-21",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 32
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-21T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20477",
+   "patientRef": "PX-30222",
+   "ageBand": "40–49",
+   "type": "missed_followup",
+   "detail": "Review after heart failure admission",
+   "team": "Cardiology",
+   "dueDate": "2026-11-12",
+   "raisedAt": "2026-11-26",
+   "daysOverdue": 2,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-25",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-12",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-09",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 5
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-26T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20481",
+   "patientRef": "PX-93528",
+   "ageBand": "30–39",
+   "type": "missed_followup",
+   "detail": "Review after transient ischaemic attack",
+   "team": "Neurology",
+   "dueDate": "2026-10-27",
+   "raisedAt": "2026-11-10",
+   "daysOverdue": 18,
+   "status": "assigned",
+   "assignedTeam": "Cardiology",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-23",
+     "source": "Patient administration system",
+     "event": "Discharged from neurology ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-27",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-24",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-10",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 9
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-10T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "R. Haddad",
+     "action": "Assigned to Cardiology",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20488",
+   "patientRef": "PX-24155",
+   "ageBand": "40–49",
+   "type": "missed_followup",
+   "detail": "Review after heart failure admission",
+   "team": "Cardiology",
+   "dueDate": "2026-11-13",
+   "raisedAt": "2026-11-27",
+   "daysOverdue": 1,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-11",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-13",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-10",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 33
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20498",
+   "patientRef": "PX-62943",
+   "ageBand": "60–69",
+   "type": "missed_followup",
+   "detail": "Surveillance clinic, 3-month",
+   "team": "Oncology",
+   "dueDate": "2026-11-01",
+   "raisedAt": "2026-11-15",
+   "daysOverdue": 13,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-17",
+     "source": "Patient administration system",
+     "event": "Discharged from oncology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-01",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-04",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-15",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 37
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-15T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20502",
+   "patientRef": "PX-46577",
+   "ageBand": "60–69",
+   "type": "missed_followup",
+   "detail": "Wound check after hip replacement",
+   "team": "Orthopaedics",
+   "dueDate": "2026-11-13",
+   "raisedAt": "2026-11-27",
+   "daysOverdue": 1,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-09",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-13",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-10",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 5
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20510",
+   "patientRef": "PX-22218",
+   "ageBand": "70–79",
+   "type": "missed_followup",
+   "detail": "Review after pneumonia admission",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-06",
+   "raisedAt": "2026-11-20",
+   "daysOverdue": 8,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-24",
+     "source": "Patient administration system",
+     "event": "Discharged from internal medicine ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-06",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-20",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 19
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-20T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20519",
+   "patientRef": "PX-88702",
+   "ageBand": "50–59",
+   "type": "missed_followup",
+   "detail": "Six-week review after stent",
+   "team": "Cardiology",
+   "dueDate": "2026-10-18",
+   "raisedAt": "2026-11-01",
+   "daysOverdue": 27,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-12",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-18",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-15",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-11-01",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 31
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-01T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20523",
+   "patientRef": "PX-16513",
+   "ageBand": "70–79",
+   "type": "missed_followup",
+   "detail": "Rhythm clinic after Holter",
+   "team": "Cardiology",
+   "dueDate": "2026-11-07",
+   "raisedAt": "2026-11-21",
+   "daysOverdue": 7,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-30",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-11-07",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-09",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-21",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 29
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-21T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20530",
+   "patientRef": "PX-29320",
+   "ageBand": "80–89",
+   "type": "missed_followup",
+   "detail": "Wound check after hip replacement",
+   "team": "Orthopaedics",
+   "dueDate": "2026-10-29",
+   "raisedAt": "2026-11-12",
+   "daysOverdue": 16,
+   "status": "assigned",
+   "assignedTeam": "Internal medicine",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-08",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-29",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-11-12",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 18
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-12T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "J. Novak",
+     "action": "Assigned to Internal medicine",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20538",
+   "patientRef": "PX-54314",
+   "ageBand": "60–69",
+   "type": "missed_followup",
+   "detail": "Epilepsy clinic review",
+   "team": "Neurology",
+   "dueDate": "2026-10-17",
+   "raisedAt": "2026-10-31",
+   "daysOverdue": 28,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-26",
+     "source": "Patient administration system",
+     "event": "Discharged from neurology ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-17",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-20",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-10-31",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 13
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 1
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-31T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20546",
+   "patientRef": "PX-41359",
+   "ageBand": "40–49",
+   "type": "missed_followup",
+   "detail": "Review after heart failure admission",
+   "team": "Cardiology",
+   "dueDate": "2026-10-17",
+   "raisedAt": "2026-10-31",
+   "daysOverdue": 28,
+   "status": "reviewed",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-16",
+     "source": "Patient administration system",
+     "event": "Discharged from cardiology ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-17",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-14",
+     "source": "Patient administration system",
+     "event": "Appointment cancelled by clinic, not rebooked"
+    },
+    {
+     "date": "2026-10-31",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 4
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-31T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "J. Novak",
+     "action": "Marked as reviewed",
+     "reason": "Already rebooked by clinic"
+    }
+   ]
+  },
+  {
+   "id": "AL-20552",
+   "patientRef": "PX-10396",
+   "ageBand": "70–79",
+   "type": "missed_followup",
+   "detail": "Wound check after hip replacement",
+   "team": "Orthopaedics",
+   "dueDate": "2026-10-07",
+   "raisedAt": "2026-10-21",
+   "daysOverdue": 38,
+   "status": "awaiting",
+   "rule": {
+    "id": "FU-02",
+    "text": "No attended appointment recorded within 14 days after the planned follow-up date, and no new appointment booked.",
+    "threshold": "14 days after planned date"
+   },
+   "evidence": [
+    {
+     "date": "2026-08-12",
+     "source": "Patient administration system",
+     "event": "Discharged from orthopaedics ward, follow-up requested"
+    },
+    {
+     "date": "2026-10-07",
+     "source": "Patient administration system",
+     "event": "Planned follow-up date"
+    },
+    {
+     "date": "2026-10-09",
+     "source": "Patient administration system",
+     "event": "Appointment recorded as not attended"
+    },
+    {
+     "date": "2026-10-21",
+     "source": "Athena",
+     "event": "No new appointment found, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 19
+    },
+    {
+     "name": "Referral register",
+     "system": "Norvane e-Referral",
+     "lastSync": "2026-11-27T23:00:00",
+     "records": 2
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-21T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule FU-02"
+    }
+   ]
+  },
+  {
+   "id": "AL-20560",
+   "patientRef": "PX-86604",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "Echocardiogram not performed",
+   "team": "Cardiology",
+   "dueDate": "2026-10-23",
+   "raisedAt": "2026-10-23",
+   "daysOverdue": 36,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Echo 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-09-25",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-10-23",
+     "source": "Athena",
+     "event": "Target time reached (Echo 28 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 38
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-23T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20568",
+   "patientRef": "PX-62007",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "Chest CT not reported",
+   "team": "Radiology",
+   "dueDate": "2026-11-22",
+   "raisedAt": "2026-11-22",
+   "daysOverdue": 6,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "CT 10 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-12",
+     "source": "Radiology information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Athena",
+     "event": "Target time reached (CT 10 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Radiology information system",
+     "system": "Ris-One",
+     "lastSync": "2026-11-28T05:31:00",
+     "records": 17
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 9
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-22T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20575",
+   "patientRef": "PX-77795",
+   "ageBand": "30–39",
+   "type": "delayed_test",
+   "detail": "Biopsy histology not reported",
+   "team": "Oncology",
+   "dueDate": "2026-11-21",
+   "raisedAt": "2026-11-23",
+   "daysOverdue": 7,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Histology 10 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-21",
+     "source": "Athena",
+     "event": "Target time reached (Histology 10 d)"
+    },
+    {
+     "date": "2026-11-23",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 26
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 31
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-23T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20580",
+   "patientRef": "PX-87780",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "Biopsy histology not reported",
+   "team": "Oncology",
+   "dueDate": "2026-11-27",
+   "raisedAt": "2026-11-29",
+   "daysOverdue": 1,
+   "status": "reviewed",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Histology 10 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-17",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "Target time reached (Histology 10 d)"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 26
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 36
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-29T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "R. Haddad",
+     "action": "Marked as reviewed",
+     "reason": "Patient contacted, appointment booked"
+    }
+   ]
+  },
+  {
+   "id": "AL-20591",
+   "patientRef": "PX-36619",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "EEG not performed",
+   "team": "Neurology",
+   "dueDate": "2026-11-03",
+   "raisedAt": "2026-11-05",
+   "daysOverdue": 25,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "EEG 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-06",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-03",
+     "source": "Athena",
+     "event": "Target time reached (EEG 28 d)"
+    },
+    {
+     "date": "2026-11-05",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 31
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 11
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-05T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20593",
+   "patientRef": "PX-35696",
+   "ageBand": "60–69",
+   "type": "delayed_test",
+   "detail": "Echocardiogram not performed",
+   "team": "Cardiology",
+   "dueDate": "2026-11-27",
+   "raisedAt": "2026-11-29",
+   "daysOverdue": 1,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Echo 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-30",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "Target time reached (Echo 28 d)"
+    },
+    {
+     "date": "2026-11-29",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 21
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 30
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-29T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20601",
+   "patientRef": "PX-69422",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "HbA1c not taken before clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-10-28",
+   "raisedAt": "2026-10-30",
+   "daysOverdue": 31,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Bloods 7 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-21",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-10-28",
+     "source": "Athena",
+     "event": "Target time reached (Bloods 7 d)"
+    },
+    {
+     "date": "2026-10-30",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 37
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 39
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-30T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20611",
+   "patientRef": "PX-68072",
+   "ageBand": "60–69",
+   "type": "delayed_test",
+   "detail": "MRI lumbar spine not reported",
+   "team": "Radiology",
+   "dueDate": "2026-11-22",
+   "raisedAt": "2026-11-22",
+   "daysOverdue": 6,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "MRI 21 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-01",
+     "source": "Radiology information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Athena",
+     "event": "Target time reached (MRI 21 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Radiology information system",
+     "system": "Ris-One",
+     "lastSync": "2026-11-28T05:31:00",
+     "records": 33
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 26
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-22T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20617",
+   "patientRef": "PX-40534",
+   "ageBand": "80–89",
+   "type": "delayed_test",
+   "detail": "HbA1c not taken before clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-18",
+   "raisedAt": "2026-11-18",
+   "daysOverdue": 10,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Bloods 7 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-11",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-18",
+     "source": "Athena",
+     "event": "Target time reached (Bloods 7 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 32
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 10
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-18T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20626",
+   "patientRef": "PX-90323",
+   "ageBand": "70–79",
+   "type": "delayed_test",
+   "detail": "Echocardiogram not performed",
+   "team": "Cardiology",
+   "dueDate": "2026-11-14",
+   "raisedAt": "2026-11-16",
+   "daysOverdue": 14,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Echo 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-17",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-14",
+     "source": "Athena",
+     "event": "Target time reached (Echo 28 d)"
+    },
+    {
+     "date": "2026-11-16",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 18
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 5
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-16T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20632",
+   "patientRef": "PX-23003",
+   "ageBand": "70–79",
+   "type": "delayed_test",
+   "detail": "Echocardiogram not performed",
+   "team": "Cardiology",
+   "dueDate": "2026-11-16",
+   "raisedAt": "2026-11-18",
+   "daysOverdue": 12,
+   "status": "assigned",
+   "assignedTeam": "Oncology",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Echo 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-19",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-16",
+     "source": "Athena",
+     "event": "Target time reached (Echo 28 d)"
+    },
+    {
+     "date": "2026-11-18",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 6
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 39
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-18T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "S. Ferreira",
+     "action": "Assigned to Oncology",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20640",
+   "patientRef": "PX-18273",
+   "ageBand": "40–49",
+   "type": "delayed_test",
+   "detail": "HbA1c not taken before clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-27",
+   "raisedAt": "2026-11-27",
+   "daysOverdue": 1,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Bloods 7 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-20",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "Target time reached (Bloods 7 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 3
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 3
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20642",
+   "patientRef": "PX-54798",
+   "ageBand": "60–69",
+   "type": "delayed_test",
+   "detail": "HbA1c not taken before clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-26",
+   "raisedAt": "2026-11-26",
+   "daysOverdue": 2,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Bloods 7 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-19",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "Athena",
+     "event": "Target time reached (Bloods 7 d)"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 29
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 28
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-26T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20654",
+   "patientRef": "PX-36888",
+   "ageBand": "70–79",
+   "type": "delayed_test",
+   "detail": "HbA1c not taken before clinic",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-22",
+   "raisedAt": "2026-11-24",
+   "daysOverdue": 6,
+   "status": "reviewed",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "Bloods 7 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-15",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Athena",
+     "event": "Target time reached (Bloods 7 d)"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 29
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 42
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-24T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "R. Haddad",
+     "action": "Marked as reviewed",
+     "reason": "Seen at another hospital"
+    }
+   ]
+  },
+  {
+   "id": "AL-20658",
+   "patientRef": "PX-25590",
+   "ageBand": "60–69",
+   "type": "delayed_test",
+   "detail": "EEG not performed",
+   "team": "Neurology",
+   "dueDate": "2026-11-18",
+   "raisedAt": "2026-11-20",
+   "daysOverdue": 10,
+   "status": "awaiting",
+   "rule": {
+    "id": "TR-05",
+    "text": "A requested test has not been performed or reported within the target time for its type.",
+    "threshold": "EEG 28 d"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-21",
+     "source": "Laboratory information system",
+     "event": "Test requested"
+    },
+    {
+     "date": "2026-11-18",
+     "source": "Athena",
+     "event": "Target time reached (EEG 28 d)"
+    },
+    {
+     "date": "2026-11-20",
+     "source": "Radiology information system",
+     "event": "Status still \"requested\", no slot booked"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 16
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 19
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-20T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule TR-05"
+    }
+   ]
+  },
+  {
+   "id": "AL-20664",
+   "patientRef": "PX-92726",
+   "ageBand": "70–79",
+   "type": "awaiting_review",
+   "detail": "Tumour marker result not acknowledged",
+   "team": "Oncology",
+   "dueDate": "2026-10-22",
+   "raisedAt": "2026-10-27",
+   "daysOverdue": 32,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-20",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-10-22",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-10-27",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 29
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 12
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20672",
+   "patientRef": "PX-26140",
+   "ageBand": "40–49",
+   "type": "awaiting_review",
+   "detail": "Abnormal troponin result not acknowledged",
+   "team": "Cardiology",
+   "dueDate": "2026-11-08",
+   "raisedAt": "2026-11-13",
+   "daysOverdue": 15,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-06",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-08",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-13",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 36
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 31
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-13T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20682",
+   "patientRef": "PX-44905",
+   "ageBand": "40–49",
+   "type": "awaiting_review",
+   "detail": "Abnormal troponin result not acknowledged",
+   "team": "Cardiology",
+   "dueDate": "2026-11-22",
+   "raisedAt": "2026-11-27",
+   "daysOverdue": 1,
+   "status": "assigned",
+   "assignedTeam": "Internal medicine",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-20",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 34
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 9
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "J. Novak",
+     "action": "Assigned to Internal medicine",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20689",
+   "patientRef": "PX-95442",
+   "ageBand": "40–49",
+   "type": "awaiting_review",
+   "detail": "Abnormal kidney function not acknowledged",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-02",
+   "raisedAt": "2026-11-07",
+   "daysOverdue": 21,
+   "status": "reviewed",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-31",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-02",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-07",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 41
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 29
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-07T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "J. Novak",
+     "action": "Marked as reviewed",
+     "reason": "Seen at another hospital"
+    }
+   ]
+  },
+  {
+   "id": "AL-20691",
+   "patientRef": "PX-73143",
+   "ageBand": "50–59",
+   "type": "awaiting_review",
+   "detail": "Incidental finding awaiting clinician sign-off",
+   "team": "Radiology",
+   "dueDate": "2026-10-31",
+   "raisedAt": "2026-11-05",
+   "daysOverdue": 23,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-29",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-10-31",
+     "source": "Radiology information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-05",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Radiology information system",
+     "system": "Ris-One",
+     "lastSync": "2026-11-28T05:31:00",
+     "records": 14
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 31
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-05T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20699",
+   "patientRef": "PX-73153",
+   "ageBand": "40–49",
+   "type": "awaiting_review",
+   "detail": "Tumour marker result not acknowledged",
+   "team": "Oncology",
+   "dueDate": "2026-11-08",
+   "raisedAt": "2026-11-13",
+   "daysOverdue": 15,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-06",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-08",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-13",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 15
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 20
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-13T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20710",
+   "patientRef": "PX-67207",
+   "ageBand": "60–69",
+   "type": "awaiting_review",
+   "detail": "Tumour marker result not acknowledged",
+   "team": "Oncology",
+   "dueDate": "2026-11-22",
+   "raisedAt": "2026-11-27",
+   "daysOverdue": 1,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-20",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-27",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 13
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 24
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-27T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20713",
+   "patientRef": "PX-24051",
+   "ageBand": "70–79",
+   "type": "awaiting_review",
+   "detail": "Tumour marker result not acknowledged",
+   "team": "Oncology",
+   "dueDate": "2026-10-19",
+   "raisedAt": "2026-10-24",
+   "daysOverdue": 35,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-17",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-10-19",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-10-24",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 42
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 41
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-24T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  },
+  {
+   "id": "AL-20720",
+   "patientRef": "PX-33530",
+   "ageBand": "60–69",
+   "type": "awaiting_review",
+   "detail": "X-ray report awaiting clinician sign-off",
+   "team": "Orthopaedics",
+   "dueDate": "2026-11-19",
+   "raisedAt": "2026-11-24",
+   "daysOverdue": 4,
+   "status": "reviewed",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-17",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-19",
+     "source": "Radiology information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-24",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Radiology information system",
+     "system": "Ris-One",
+     "lastSync": "2026-11-28T05:31:00",
+     "records": 16
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 39
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-24T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    },
+    {
+     "at": "2026-11-26T15:40:00",
+     "by": "S. Ferreira",
+     "action": "Marked as reviewed",
+     "reason": "Already rebooked by clinic"
+    }
+   ]
+  },
+  {
+   "id": "AL-20730",
+   "patientRef": "PX-79182",
+   "ageBand": "80–89",
+   "type": "awaiting_review",
+   "detail": "X-ray report awaiting clinician sign-off",
+   "team": "Orthopaedics",
+   "dueDate": "2026-10-23",
+   "raisedAt": "2026-10-28",
+   "daysOverdue": 31,
+   "status": "assigned",
+   "assignedTeam": "Oncology",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-10-21",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-10-23",
+     "source": "Radiology information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-10-28",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Radiology information system",
+     "system": "Ris-One",
+     "lastSync": "2026-11-28T05:31:00",
+     "records": 8
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 12
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-10-28T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    },
+    {
+     "at": "2026-11-27T10:12:00",
+     "by": "L. Brandt",
+     "action": "Assigned to Oncology",
+     "reason": "Patient now under their care"
+    }
+   ]
+  },
+  {
+   "id": "AL-20733",
+   "patientRef": "PX-13346",
+   "ageBand": "60–69",
+   "type": "awaiting_review",
+   "detail": "Abnormal kidney function not acknowledged",
+   "team": "Internal medicine",
+   "dueDate": "2026-11-20",
+   "raisedAt": "2026-11-25",
+   "daysOverdue": 3,
+   "status": "awaiting",
+   "rule": {
+    "id": "RV-03",
+    "text": "A result flagged abnormal by the reporting department has not been acknowledged by a clinician within 5 days.",
+    "threshold": "5 days after report"
+   },
+   "evidence": [
+    {
+     "date": "2026-11-18",
+     "source": "Laboratory information system",
+     "event": "Sample received"
+    },
+    {
+     "date": "2026-11-20",
+     "source": "Laboratory information system",
+     "event": "Reported, flagged abnormal"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Athena",
+     "event": "Not acknowledged after 5 days, alert raised"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Laboratory information system",
+     "system": "LabTrack",
+     "lastSync": "2026-11-28T05:52:00",
+     "records": 39
+    },
+    {
+     "name": "Patient administration system",
+     "system": "Hollin PAS 4.2",
+     "lastSync": "2026-11-28T05:40:00",
+     "records": 22
+    }
+   ],
+   "audit": [
+    {
+     "at": "2026-11-25T06:00:00",
+     "by": "Athena",
+     "action": "Alert raised by rule RV-03"
+    }
+   ]
+  }
+ ]
+}
